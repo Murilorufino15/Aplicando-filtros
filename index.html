@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo de produtos</title>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+    <h1>Catálogo de produtos</h1>
+    <div class="filtros">
+        <input type="text" id="campoBusca" placeholder="Digite para buscar um produto.">
+        <select id="ordenacao">
+            <option value="nome-az">Nome (A-Z).</option>
+            <option value="nome-za">Nome (Z-A).</option>
+            <option value="preco-menor">Menor preço.</option>
+            <option value="preco-maior">Maior preço.</option>
+        </select>
+    </div>
+    <div id="listaProdutos" class="lista-produtos"></div>
+    <script src="scripts/script.js"></script>
+</body>
+</html>
